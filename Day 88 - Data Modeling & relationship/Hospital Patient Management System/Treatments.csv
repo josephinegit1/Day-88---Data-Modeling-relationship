@@ -1,0 +1,6 @@
+TreatmentID,TreatmentName,Category,Cost
+T001,Heart Checkup,Cardiology,500
+T002,Brain MRI,Neurology,1200
+T003,Fracture Fixation,Orthopedics,800
+T004,Skin Allergy Test,Dermatology,300
+T005,Child Vaccination,Pediatrics,150

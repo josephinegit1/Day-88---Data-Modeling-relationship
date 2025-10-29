@@ -1,0 +1,11 @@
+CustomerID,CustomerName,Age,Gender,Location
+C001,Alice Johnson,29,Female,New York
+C002,Ben Carter,34,Male,Los Angeles
+C003,Chloe Brown,41,Female,Chicago
+C004,David Lee,28,Male,Houston
+C005,Emma Davis,35,Female,Phoenix
+C006,Frank Wilson,39,Male,San Diego
+C007,Grace Taylor,26,Female,San Francisco
+C008,Henry Moore,31,Male,Dallas
+C009,Ivy Anderson,44,Female,Seattle
+C010,Jack Thomas,38,Male,Denver

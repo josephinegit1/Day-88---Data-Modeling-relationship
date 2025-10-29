@@ -1,0 +1,10 @@
+BillingID,AppointmentID,AmountPaid,PaymentMode,Discount
+B001,A001,475,Cash,0.05
+B002,A002,1200,Credit Card,0
+B003,A004,300,Cash,0
+B004,A005,150,Online,0
+B005,A006,475,Online,0.05
+B006,A007,1200,Credit Card,0
+B007,A008,800,Online,0
+B008,A009,300,Cash,0
+B009,A010,150,Credit Card,0

@@ -1,0 +1,7 @@
+CustomerID,CustomerName,Gender,Age,Country,City,Segment
+C001,Alice Johnson,F,32,USA,New York,Consumer
+C002,Bob Smith,M,45,USA,Chicago,Corporate
+C003,Charlie Lee,M,28,Canada,Toronto,Home Office
+C004,Diana Patel,F,37,UK,London,Consumer
+C005,Ethan Brown,M,50,Australia,Sydney,Corporate
+C006,Fiona Davis,F,29,USA,Seattle,Consumer

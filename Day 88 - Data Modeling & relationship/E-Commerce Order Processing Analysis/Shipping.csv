@@ -1,0 +1,4 @@
+ShippingID,ShippingMode,Carrier,Cost,Destination
+S001,Standard,FedEx,20,Domestic
+S002,Express,UPS,35,International
+S003,Standard,DHL,25,Domestic

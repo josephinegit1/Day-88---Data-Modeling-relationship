@@ -1,0 +1,7 @@
+ProductID,ProductName,Category,SubCategory,UnitPrice,Cost,Supplier
+P001,Laptop Pro 15,Electronics,Laptops,1200,900,TechCorp
+P002,Wireless Mouse,Electronics,Accessories,40,20,GadgetPlus
+P003,Office Chair,Furniture,Chairs,150,100,ComfortWare
+P004,Standing Desk,Furniture,Desks,300,220,WorkEase
+P005,Noise Cancelling Headphones,Electronics,Audio,200,140,SoundTech
+P006,Coffee Maker,Appliances,Kitchen,90,60,HomeEssentials

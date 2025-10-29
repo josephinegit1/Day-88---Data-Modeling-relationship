@@ -1,0 +1,6 @@
+ProductID,ProductName,Category,Brand,UnitPrice,CostPrice
+P001,Laptop X200,Electronics,TechPro,900,650
+P002,Smartphone A5,Electronics,MobileMax,600,420
+P003,Wireless Headphones,Accessories,SoundBeat,120,80
+P004,Office Chair,Home & Office,ComfortPlus,150,90
+P005,Smartwatch Z3,Electronics,TimeTek,250,180
